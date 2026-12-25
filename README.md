@@ -1,6 +1,8 @@
 
 # Android Flow Testing
 
+[![Android CI](https://github.com/Stambulo/android-flow-testing/actions/workflows/android-ci.yml/badge.svg)](https://github.com/Stambulo/android-flow-testing/actions/workflows/android-ci.yml)
+
 Practical examples of testing Kotlin coroutines and StateFlow in Android ViewModels using Turbine, kotlinx-coroutines-test, and Mockito.
 
 ## Overview
